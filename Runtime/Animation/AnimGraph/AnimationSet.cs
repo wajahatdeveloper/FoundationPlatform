@@ -253,7 +253,7 @@ namespace AetherNexus.FoundationPlatform.Animation
 
 		[Tooltip("Normalized time playback starts from (0 = clip start). Raise it to skip an authored lead-in, " +
 		         "e.g. a death clip that stands still for a moment before it collapses. Ignored by sequence playback " +
-		         "and by debug scrub, which pass their own start time.")]
+		         "and by debug scrub, which pass their own start time. On a locomotion direction clip it is where in the clip the left foot lands, so blended clips step together.")]
 		[PropertyRange(0f, 1f)]
 		public float startNormalizedTime;
 
